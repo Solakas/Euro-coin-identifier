@@ -1,0 +1,5 @@
+{
+  "name": "Euro Coin Identifier",
+  "description": "An AI-powered application that identifies Euro coins from an uploaded photo. It provides details about the coin's country of origin, mintage year, production numbers, and estimated collector's market value.",
+  "requestFramePermissions": []
+}
